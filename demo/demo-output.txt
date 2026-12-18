@@ -1,0 +1,20 @@
+Archive: 6 files, ~246 tokens, ONE request
+DEMO MODE — sample report (no Savant call made)
+
+#1 [CONTRADICTION] He swore NEVER. Then he did it anyway.
+   ep01.txt 00:02:10  "I will never trade with leverage. Ever. Write that down."
+   ep03.txt 00:08:44  "Okay, small confession. I opened a tiny leveraged long. Tiny."
+   ep05.txt 00:11:09  "The leveraged long? Liquidated. All of it. In nine seconds."
+   Why: Three-episode arc: vow, betrayal, punishment. No single transcript contains the joke.
+
+#2 [AGED PREDICTION] "Sixty K is the floor." It had a basement.
+   ep01.txt 00:14:40  "Bitcoin will never go below sixty thousand again. Mark my words."
+   ep04.txt 00:03:12  "We just wicked to fifty-eight. The floor had a basement."
+   Why: Prediction and its own punchline, weeks apart, in his own words.
+
+#3 [PAYOFF] A promise from episode 1. Paid in episode 6.
+   ep01.txt 00:31:05  "If we hit a hundred K I will shave my head live. Promise."
+   ep06.txt 00:01:30  "One hundred K. Chat, bring the clippers. A promise is a promise."
+   Why: Long-running promise resolves on camera; loyal viewers feel rewarded.
+
+Saved report.json
