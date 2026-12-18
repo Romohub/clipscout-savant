@@ -40,4 +40,10 @@ Transcripts: `.txt/.md/.srt/.vtt`, one file per episode, `[HH:MM:SS]` lines.
 a head-shave promise paid 5 episodes later) and the report format Savant
 returns. Real archives are 100–1000× larger — that is the point of 4M tokens.
 
+**Real Savant run (proof):** 2026-12-18 20:45 UTC, model
+`subq-savant-1.4`, one request over the 6-episode sample archive —
+700 prompt tokens, 8,873 completion tokens, 9,573 total — returned
+5 cross-episode moments. Full output with run metadata:
+[`demo/real_report.json`](demo/real_report.json).
+
 Built by Romo7 Studio for the Contextmaxxing Competition.

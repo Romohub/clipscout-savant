@@ -1,0 +1,181 @@
+{
+  "run": {
+    "provider": "SubQ Savant",
+    "model": "subq-savant-1.4",
+    "endpoint": "https://api.subq.ai/v1/chat/completions",
+    "date_utc": "2026-12-18T20:45:06.936733+00:00",
+    "archive_files": 6,
+    "archive_chars": 986,
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 8873,
+      "total_tokens": 9573,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7369
+      }
+    },
+    "response_id": "chatcmpl-mxtgj0zk_at3gh9"
+  },
+  "stats": {
+    "files": 6,
+    "chars": 986,
+    "est_tokens": 246
+  },
+  "moments": [
+    {
+      "rank": 1,
+      "type": "PAYOFF",
+      "hook_2s": "He promised a head shave at 100K.",
+      "episodes": [
+        "ep01",
+        "ep06"
+      ],
+      "evidence": [
+        {
+          "episode": "ep01",
+          "timestamp": "00:31:05",
+          "quote": "If we hit a hundred K I will shave my head live. Promise."
+        },
+        {
+          "episode": "ep06",
+          "timestamp": "00:01:30",
+          "quote": "One hundred K. Chat, bring the clippers. A promise is a promise."
+        },
+        {
+          "episode": "ep06",
+          "timestamp": "00:09:47",
+          "quote": "This haircut cost me a liquidation and a floor prediction. Worth it."
+        }
+      ],
+      "why_it_works": "A throwaway dare from ep01 actually comes due. The payoff lands harder because ep06 ties the haircut to both the liquidation and the failed floor call in one self-aware line.",
+      "share_recipient": "the friend who always says a promise is a promise",
+      "caption_x": "He said he would shave his head at 100K. He did. The haircut cost him a liquidation and a floor prediction. Worth it.",
+      "risk": "Low. Self-deprecating payoff; avoid framing 100K as a guaranteed target or financial advice."
+    },
+    {
+      "rank": 2,
+      "type": "CONTRADICTION",
+      "hook_2s": "Never leverage. Then: a tiny leveraged long.",
+      "episodes": [
+        "ep01",
+        "ep03"
+      ],
+      "evidence": [
+        {
+          "episode": "ep01",
+          "timestamp": "00:02:10",
+          "quote": "I will never trade with leverage. Ever. Write that down."
+        },
+        {
+          "episode": "ep03",
+          "timestamp": "00:08:44",
+          "quote": "Okay, small confession. I opened a tiny leveraged long. Tiny."
+        }
+      ],
+      "why_it_works": "The absolute rule is broken by the host himself, and the repeated 'Tiny' is the perfect tell that he knows it is a bad idea.",
+      "share_recipient": "your crypto group chat",
+      "caption_x": "I will never trade with leverage. Ever. Three episodes later: I opened a tiny leveraged long. Tiny.",
+      "risk": "Low. Mocks the host's own inconsistency; do not present as a trading recommendation."
+    },
+    {
+      "rank": 3,
+      "type": "AGED PREDICTION",
+      "hook_2s": "60K was the floor. Then: 58K.",
+      "episodes": [
+        "ep01",
+        "ep02",
+        "ep04"
+      ],
+      "evidence": [
+        {
+          "episode": "ep01",
+          "timestamp": "00:14:40",
+          "quote": "Bitcoin will never go below sixty thousand again. Mark my words."
+        },
+        {
+          "episode": "ep02",
+          "timestamp": "00:19:18",
+          "quote": "Sixty K is the floor. The floor is concrete."
+        },
+        {
+          "episode": "ep04",
+          "timestamp": "00:03:12",
+          "quote": "We just wicked to fifty-eight. The floor had a basement."
+        }
+      ],
+      "why_it_works": "The call gets more confident before it breaks: 'never' becomes 'concrete.' Ep04's basement line is the collapse in one image.",
+      "share_recipient": "the friend who screenshots your market calls",
+      "caption_x": "Bitcoin will never go below sixty thousand again. Then: We just wicked to fifty-eight. The floor had a basement.",
+      "risk": "Medium. Price prediction content; label as archive comedy, not financial advice."
+    },
+    {
+      "rank": 4,
+      "type": "CHARACTER ARC",
+      "hook_2s": "Leverage kills. Then: liquidated in nine seconds.",
+      "episodes": [
+        "ep02",
+        "ep03",
+        "ep05"
+      ],
+      "evidence": [
+        {
+          "episode": "ep02",
+          "timestamp": "00:05:22",
+          "quote": "Leverage is how accounts die. I have seen it a hundred times."
+        },
+        {
+          "episode": "ep03",
+          "timestamp": "00:22:31",
+          "quote": "It is not gambling if you size it right, chat."
+        },
+        {
+          "episode": "ep05",
+          "timestamp": "00:11:09",
+          "quote": "The leveraged long? Liquidated. All of it. In nine seconds."
+        },
+        {
+          "episode": "ep05",
+          "timestamp": "00:11:20",
+          "quote": "I told you people leverage kills. I should have listened to me."
+        }
+      ],
+      "why_it_works": "The stance shifts in stages: warning, rationalizing, liquidated, then blaming himself. Nine seconds is the punchline.",
+      "share_recipient": "the friend who needs to hear I should have listened to me",
+      "caption_x": "Leverage is how accounts die. It is not gambling if you size it right. Nine seconds later: liquidated.",
+      "risk": "Medium. Liquidation and leverage themes; avoid glamorizing risky trading."
+    },
+    {
+      "rank": 5,
+      "type": "CALLBACK GOLD",
+      "hook_2s": "60K was concrete. Then: a basement.",
+      "episodes": [
+        "ep02",
+        "ep04"
+      ],
+      "evidence": [
+        {
+          "episode": "ep02",
+          "timestamp": "00:19:18",
+          "quote": "Sixty K is the floor. The floor is concrete."
+        },
+        {
+          "episode": "ep04",
+          "timestamp": "00:03:12",
+          "quote": "We just wicked to fifty-eight. The floor had a basement."
+        },
+        {
+          "episode": "ep04",
+          "timestamp": "00:27:50",
+          "quote": "Whoever wrote down my sixty K quote, burn that paper."
+        }
+      ],
+      "why_it_works": "The concrete-floor boast is funny on its own, but ep04 turns it into a basement and then asks viewers to burn the receipt. The second line only exists because of the first.",
+      "share_recipient": "the friend who still has your old price target saved",
+      "caption_x": "Sixty K is the floor. The floor is concrete. Two episodes later: The floor had a basement.",
+      "risk": "Low. Self-mocking; no live price claim."
+    }
+  ]
+}
